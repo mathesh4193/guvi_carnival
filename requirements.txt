@@ -1,0 +1,10 @@
+streamlit
+spacy
+pypdf
+python-docx
+openai
+anthropic
+python-dotenv
+pandas
+numpy
+cryptography
